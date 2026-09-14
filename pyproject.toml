@@ -1,0 +1,18 @@
+[project]
+name = "obfuscar-docs"
+version = "0.0.0"
+description = "Documentation site for Obfuscar"
+authors = [
+  {name = "LeXtudio Inc.", email = "support@lextudio.com"},
+]
+readme = "README.md"
+requires-python = ">=3.13"
+
+[project.optional-dependencies]
+docs = [
+  "sphinx",
+  "sphinx-copybutton",
+  "sphinx-sitemap-lextudio",
+  "sphinx-notfound-page",
+  "furo",
+]
