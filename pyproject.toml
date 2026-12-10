@@ -7,12 +7,19 @@ authors = [
 ]
 readme = "README.md"
 requires-python = ">=3.13"
-
-[project.optional-dependencies]
-docs = [
+dependencies = [
   "sphinx",
   "sphinx-copybutton",
   "sphinx-sitemap-lextudio",
   "sphinx-notfound-page",
   "furo",
 ]
+
+# The packages moved to the main dependencies. The name stays, so that "--extra docs" still works.
+[project.optional-dependencies]
+docs = []
+
+# Cloudflare Pages runs "pip install ." before the build command. Without this, setuptools finds the content folders,
+# takes them for packages and stops.
+[tool.setuptools]
+packages = []

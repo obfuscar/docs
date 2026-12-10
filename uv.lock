@@ -335,9 +335,7 @@ wheels = [
 name = "obfuscar-docs"
 version = "0.0.0"
 source = { virtual = "." }
-
-[package.optional-dependencies]
-docs = [
+dependencies = [
     { name = "furo" },
     { name = "sphinx" },
     { name = "sphinx-copybutton" },
@@ -347,11 +345,11 @@ docs = [
 
 [package.metadata]
 requires-dist = [
-    { name = "furo", marker = "extra == 'docs'" },
-    { name = "sphinx", marker = "extra == 'docs'" },
-    { name = "sphinx-copybutton", marker = "extra == 'docs'" },
-    { name = "sphinx-notfound-page", marker = "extra == 'docs'" },
-    { name = "sphinx-sitemap-lextudio", marker = "extra == 'docs'" },
+    { name = "furo" },
+    { name = "sphinx" },
+    { name = "sphinx-copybutton" },
+    { name = "sphinx-notfound-page" },
+    { name = "sphinx-sitemap-lextudio" },
 ]
 provides-extras = ["docs"]
 
