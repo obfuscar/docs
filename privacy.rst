@@ -3,7 +3,7 @@ Privacy Policy
 
 This privacy policy was last updated on 2026-12-10.
 
-This privacy policy describes how Obfuscar ("we", "us", or "our") collects,
+This privacy policy describes how LeXtudio Inc. ("we", "us", or "our") collects,
 uses, and discloses your information when you use our documentation site (the
 "Service").
 
